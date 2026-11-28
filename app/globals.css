@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1c1410;
+  --cream: #fffbf4;
+  --accent: #e85d1a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #e85d1a;
+  color: #fffbf4;
+}
+
+/* Glossy gradient primary button with a press state */
+.btn-gloss {
+  background: linear-gradient(180deg, #ff8a3d 0%, #e85d1a 55%, #d14e0f 100%);
+  box-shadow: 4px 4px 0 #1c1410, inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 10px 24px rgba(232, 93, 26, 0.35);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+}
+.btn-gloss:hover {
+  filter: brightness(1.05);
+}
+.btn-gloss:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #1c1410, inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.btn-gloss-green {
+  background: linear-gradient(180deg, #3ecf74 0%, #22a35a 55%, #178a49 100%);
+  box-shadow: 4px 4px 0 #1c1410, inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 10px 24px rgba(34, 163, 90, 0.35);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.15s ease;
+}
+.btn-gloss-green:hover {
+  filter: brightness(1.05);
+}
+.btn-gloss-green:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #1c1410, inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.btn-ink {
+  background: #1c1410;
+  color: #fffbf4;
+  box-shadow: 4px 4px 0 rgba(28, 20, 16, 0.35);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+.btn-ink:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 rgba(28, 20, 16, 0.35);
+}
+
+/* Menu / panel cards that lift on hover */
+.card-lift {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.card-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 8px 10px 0 #1c1410, 0 22px 44px rgba(28, 20, 16, 0.2);
+}
+
+/* Gradient pickup board */
+.board-panel {
+  background: linear-gradient(160deg, #2a1c14 0%, #1c1410 60%, #120c09 100%);
+  box-shadow: 8px 8px 0 rgba(28, 20, 16, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.ready-chip {
+  background: linear-gradient(180deg, #3ecf74, #22a35a);
+  box-shadow: 0 4px 0 #146c3a, 0 10px 20px rgba(34, 163, 90, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.prep-chip {
+  background: #fff4e2;
+  box-shadow: 0 4px 0 rgba(255, 244, 226, 0.35), inset 0 0 0 2px rgba(255, 244, 226, 0.25);
+}
+
+/* Sunken form fields */
+.field {
+  background: #fff;
+  box-shadow: inset 0 2px 5px rgba(28, 20, 16, 0.12);
+  border: 2px solid #1c1410;
+  border-radius: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  width: 100%;
+  outline: none;
+}
+.field:focus {
+  box-shadow: inset 0 2px 5px rgba(28, 20, 16, 0.12), 0 0 0 3px rgba(232, 93, 26, 0.4);
+}
